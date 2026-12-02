@@ -153,7 +153,6 @@ def get_optimal_comp(df, col_n):
     optimo = stats[stats['mean'] <= umbral].index.min()  # <= (corrección de &lt;=)
     return optimo, stats
 
-
 def predict_temp(X: pd.DataFrame, df_bestmodel: pd.DataFrame, target_var: str) -> pd.Series:
     """
     Predice la variable objetivo 'target_var' a partir de:
@@ -355,7 +354,6 @@ vif = pd.DataFrame()
 vif["Variable"] = X_vif.columns
 vif["VIF"] = [variance_inflation_factor(X_vif.values, i)
               for i in range(X_vif.shape[1])]
-
 
 #>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> DESCOMPOSICIÓN <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
 
